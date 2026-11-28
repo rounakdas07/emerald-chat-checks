@@ -1,0 +1,56 @@
+[
+  {
+    "id": "cdc",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/BIOPRO_G.htm",
+    "final_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/BIOPRO_G.htm",
+    "status": 200,
+    "retrieved_at": "2026-11-28T15:02:34.791677+00:00",
+    "bytes": 98660,
+    "sha256": "9a86feeba51d6958f016eb627b1e7e35bb442e65160023e8dbf534f8b64ec002",
+    "anchor_checks": {
+      "0.05551": true,
+      "0.02586": true
+    }
+  },
+  {
+    "id": "ifcc",
+    "url": "https://ifcchba1c.org/GeneralInformation.aspx?I=8",
+    "final_url": "https://ifcchba1c.org/GeneralInformation.aspx?I=8",
+    "status": 200,
+    "retrieved_at": "2026-11-28T15:02:35.326130+00:00",
+    "bytes": 18647,
+    "sha256": "3a9689d80f5f035d1f783725a97ef3914979a40c9d3d4cb27c828312e7fb4c31",
+    "anchor_checks": {
+      "0.0915": true,
+      "2.15": true
+    }
+  },
+  {
+    "id": "observation",
+    "url": "https://www.hl7.org/fhir/R4/observation-definitions.html",
+    "final_url": "https://www.hl7.org/fhir/R4/observation-definitions.html",
+    "status": 200,
+    "retrieved_at": "2026-11-28T15:02:34.465308+00:00",
+    "bytes": 60059,
+    "sha256": "0377eafc8bd2d9753724141ef0039926e6ed1d142abcaef88fad6e2d9ffdf998",
+    "anchor_checks": {
+      "physiologically relevant time": true,
+      "Observation.issued": true,
+      "dataAbsentReason": true
+    }
+  },
+  {
+    "id": "status",
+    "url": "https://www.hl7.org/fhir/R4/valueset-observation-status.html",
+    "final_url": "https://www.hl7.org/fhir/R4/valueset-observation-status.html",
+    "status": 200,
+    "retrieved_at": "2026-11-28T15:02:34.510290+00:00",
+    "bytes": 21253,
+    "sha256": "2bbecd730854b4b46c0484011ec4ccfce914858a00f248157d68d4bb9b3c331c",
+    "anchor_checks": {
+      "corrected": true,
+      "entered-in-error": true,
+      "preliminary": true
+    }
+  }
+]

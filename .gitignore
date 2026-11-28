@@ -1,0 +1,7 @@
+.cache/
+.openai/
+dist/
+__pycache__/
+*.pyc
+results/
+.env
